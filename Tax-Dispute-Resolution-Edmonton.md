@@ -2,15 +2,15 @@
 
 At Accountants Edmonton, we understand that dealing with tax disputes can be stressful and overwhelming. Our team of experienced tax professionals is here to provide comprehensive assistance and representation for tax dispute resolution in Edmonton, Canada. Whether you are facing an audit, assessment, or disagreement with the Canada Revenue Agency (CRA), we can guide you through the resolution process with expertise and professionalism. Discover how our services can help you navigate tax disputes effectively:
 
-## # 1. Audit Support and Representation
+## 1. Audit Support and Representation
 
 Being selected for a tax audit by the CRA can be a challenging experience. Our tax professionals have extensive experience in assisting individuals and businesses throughout the audit process. We provide support and representation during all stages of the audit, including gathering and organizing documentation, communicating with the CRA auditors on your behalf, and ensuring compliance with the audit requirements. Our goal is to help you navigate the audit smoothly while minimizing the potential impact on your tax liabilities.
 
-## # 2. Notice of Assessment Disputes
+## 2. Notice of Assessment Disputes
 
 If you disagree with a Notice of Assessment issued by the CRA, it's essential to take appropriate steps to resolve the dispute. Our team can assist you in reviewing the assessment, identifying discrepancies or errors, and preparing a well-documented response to challenge the assessment. We guide you through the dispute resolution procedures, including filing a Notice of Objection, gathering supporting evidence, and presenting your case effectively. Our aim is to protect your rights, advocate for your position, and seek a fair resolution to the dispute.
 
-## # 3. Voluntary Disclosures
+## 3. Voluntary Disclosures
 
 If you have unreported income or made errors on your tax returns in previous years, the Voluntary Disclosure Program (VDP) may provide an opportunity to rectify the situation. Our tax professionals can help you assess your eligibility for the VDP, prepare and submit a Voluntary Disclosure application, and navigate the disclosure process with the CRA. We work diligently to protect your interests, maintain confidentiality, and minimize the potential penalties and consequences associated with non-compliance.
 
